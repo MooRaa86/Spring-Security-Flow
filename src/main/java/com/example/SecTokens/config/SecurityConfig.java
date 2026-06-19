@@ -62,7 +62,8 @@ public class SecurityConfig {
                                 "/swagger-ui.html",
                                 "/v3/api-docs/**",
                                 "/v3/api-docs.yaml",
-                                "/swagger-resources/**").permitAll()
+                                "/swagger-resources/**",
+                                "/home/**").permitAll()
                         .anyRequest().authenticated()
                 );
         http.exceptionHandling(ex -> ex
